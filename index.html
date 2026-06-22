@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fogo & Sabor | Hamburgueria Artesanal - Protifólio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">Fogo & <span>Sabor</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#cardapio">Cardápio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <h1>O verdadeiro sabor do fogo na sua mesa</h1>
+                <p>Hambúrgueres artesanais grelhados no fogo de verdade, com ingredientes selecionados e aquele toque secreto que você só encontra aqui.</p>
+                <a href="#cardapio" class="btn">Ver Cardápio</a>
+            </div>
+            <div class="hero-image">
+                <img src="img/WhatsApp Image 2026-06-22 at 17.13.07.jpeg" alt="Combo Burger Fogo e Sabor">
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio" class="menu">
+        <div class="container">
+            <h2 class="section-title">Nossos Clássicos</h2>
+            <div class="menu-grid">
+                
+                <div class="menu-card">
+                    <h3>Fogo Supremo</h3>
+                    <p>Blend artesanal de 180g, queijo cheddar derretido, bacon crocante, cebola caramelizada e molho barbecue artesanal.</p>
+                    <div class="price">R$ 34,90</div>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Sabor Picante</h3>
+                    <p>Blend de 180g, queijo prato, geleia de pimenta caseira, rúcula fresca e maionese de ervas no pão de brioche.</p>
+                    <div class="price">R$ 32,90</div>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Duplo Brasa</h3>
+                    <p>Dois blends de 150g, dobro de queijo cheddar, fatias de picles da casa e molho especial Fogo & Sabor.</p>
+                    <div class="price">R$ 42,90</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2 class="section-title">Faça seu Pedido ou Fale Conosco</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nome</label>
+                    <input type="text" id="name" required placeholder="Seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" required placeholder="Seu melhor e-mail">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensagem / Pedido</label>
+                    <textarea id="message" rows="5" required placeholder="O que você deseja nos dizer?"></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Fogo & Sabor. Todos os direitos reservados.</p>
+            <p>Rua da Brasa, 123 - Centro | Tel: (11) 99999-9999</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
